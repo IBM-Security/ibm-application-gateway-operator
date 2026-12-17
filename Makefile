@@ -310,6 +310,7 @@ catalog-cleanup:
 
 .PHONY: certs
 certs:
+	test/certs/generate.sh
 	mkdir -p /tmp/k8s-webhook-server/serving-certs
-	cp test/certs/* /tmp/k8s-webhook-server/serving-certs/
+	cp test/certs/tls.* /tmp/k8s-webhook-server/serving-certs/
 
